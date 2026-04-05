@@ -1,0 +1,65 @@
+---
+description: Product SKUs, Sun's Soup patent foundation, formulations, and channel rules
+alwaysApply: true
+---
+
+# Product Line
+
+## Sun's Soup Herbal Foundation (mandatory for every SKU)
+**Expired US Patent #5437866** (Sun's Soup) — public domain. Every TENACEA product must include **all four** foundational ingredients. On the website they are grouped under **"Sun's Soup Herbal Foundation"** (alternate label: **"Foundational Patent Base"**).
+
+1. **Shiitake** (*Lentinus edodes*)
+2. **Mung Bean** (*Phaseolus radiatus*)
+3. **Hedyotis diffusa** (Bai Hua She She Cao)
+4. **Scutellaria barbata** (Ban Zhi Lian)
+
+- **Source of truth for web copy:** `website/src/lib/sunSoupPatent.ts` (`PATENT_BASE_INGREDIENTS`, `PATENT_FOUNDATION_LABEL`).
+- **Duplicate rule (Forte):** Shiitake appears only in the foundation block with Latin name — **do not** add a second Shiitake line under Forte "Additional actives."
+
+## Public website vs internal specs
+- **Marketing site** lists ingredients with **structure/function** wording and may omit exact milligram amounts (proprietary blends).
+- **Internal / RFQ / Supplement Facts** may still use precise mg and extracts — keep internal docs aligned with manufacturing; do not paste unreconciled mg claims onto the consumer site without legal review.
+
+## TENACEA Daily ($45) — Foundational Immune Support
+- Claim: "Supports healthy immune function"
+- Positioning: mushroom-forward daily support; includes patent foundation + concentrated mushroom extracts (see live `website` product data).
+
+## TENACEA Forte ($55) — Hero product
+- Claim: "Supports robust immune response"
+- Includes patent foundation + concentrated mushroom/botanical actives (Turkey Tail, Reishi, Astragalus, EGCG, etc. — see `website` for current list without duplicate Shiitake in actives).
+- Vegetarian HPMC capsules, amber glass, 60 caps / 30-day supply positioning on site.
+
+## TENACEA Complete ($65)
+- Claim: "Comprehensive mushroom nutrition"
+- Full-spectrum positioning; patent foundation + extended actives (e.g. resveratrol, sulforaphane) per site.
+
+## TENACEA Energy ($50)
+- Claim: "Supports natural energy and vitality"
+- Cordyceps-forward; patent foundation + supporting extracts per site.
+
+## TENACEA Professional ($75) — Practitioner channel only
+- Maximum potency; **Curcumin/Piperine** and other actives — **not** for DTC (CYP450 interactions).
+- Patent foundation still required; practitioner supervision mandatory.
+- 3 capsules daily (positioning on site).
+
+## Core ingredients reference (internal)
+| Ingredient | Primary role | Evidence | Key concern |
+|---|---|---|---|
+| Turkey Tail (PSK) | Immune modulation | Strong | None |
+| Shiitake (Lentinan) | Macrophage activation | Strong | None |
+| Reishi (Triterpenes) | Adaptogenic support | Moderate–Strong | Blood thinning; dual extraction |
+| Maitake (D-Fraction) | Immune support | Moderate | Blood glucose |
+| Cordyceps militaris | Energy/vitality | Moderate | Blood glucose |
+| Chaga | Cellular support (preclinical pathways) | Preclinical | Oxalates |
+| Astragalus | Wellness / immune support literature | Strong literature | Immunosuppressants |
+| EGCG (decaf) | Broad cellular support | Strong | High-dose liver concern at extremes |
+| Resveratrol | Longevity-related pathways | Moderate–Strong | Bioavailability |
+| Sulforaphane | Nrf2 | Strong | Heat-sensitive |
+| Curcumin+Piperine | Heavily studied | Very Strong | **CYP450 — Professional only** |
+
+## Production / business (hero SKU — internal targets)
+- MOQ, COGS, margin targets: see **business-operations.mdc**; subject to manufacturer quotes.
+
+## Locked decisions
+- **Huaier:** Not in core line — reserve for possible future Hepatic SKU.
+- **Cordyceps:** *C. militaris* cultivated, not wild *C. sinensis*.

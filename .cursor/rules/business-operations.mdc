@@ -1,0 +1,46 @@
+---
+description: Business operations, launch roadmap, manufacturers, budget, and financial projections
+alwaysApply: true
+---
+
+# Business Operations & Launch
+
+## Timeline: 16–20 weeks | Budget: $45,000–$65,000
+
+## Phase 1: Legal & Business (Weeks 1–4) — IN PROGRESS
+- LLC formation (Delaware preferred) + EIN + business bank account
+- Insurance: General Liability ($1M/$2M) + Product Liability ($1–2M) via Hiscox, Next, or Hartford
+- Regulatory attorney consultation — Marc Ullman (Rivkin Radler), CGMB (supplementcounsel.com), Irving Wiesen, or Cohen Healthcare Law
+- Trademark: professional search ($300–$500) + USPTO filing (Class 5, TEAS Plus, Intent to Use)
+
+## Phase 2: Product Development (Weeks 3–10)
+**Tier 1 Manufacturers (contact simultaneously for RFQs):**
+1. Superior Supplement Manufacturing — NSF, GMP, NPA, TGA, SQF, Organic, Kosher, Halal. Best for mushroom formulations. No setup fees, 8–10 week lead.
+2. Vitaquest International — FSSC 22000, NSF GMP, USP GMP. 45+ years, 4,000+ products.
+3. GMP Labs California — NSF GMP for Sport, USDA Organic, FDA Drug License. Pharmaceutical-grade.
+
+**Tier 2:** Willings (fast 4–6 wk), Matsun (low MOQ 2,500), Vitalpax (pilot batches)
+
+## Phase 3: Brand & Website (Weeks 6–12)
+- Brand design: $2–5K via 99designs, Dribbble, or LinkedIn
+- **Live stack (this repo):** Next.js static export → `out/` → **Cloudflare Pages** (`tenacea.com`). See **`website-codebase.mdc`** and root **`HANDOVER.md`**.
+- **E‑commerce:** Stripe Checkout (client-side); cart state in `localStorage` — no Next.js API routes in the static deploy.
+- **Optional later:** Shopify headless or full storefront, ReCharge/Bold, Klaviyo, ShipBob/ShipStation — not required for current static marketing site.
+
+## Phase 4: Content & Launch (Weeks 11–16)
+- Podcast, email sequences, social content, GA + Meta Pixel, FDA facility registration
+
+## Website Architecture (Regulatory Compliant)
+| Page | Content |
+|---|---|
+| Homepage | Hero, value prop, featured product, testimonials |
+| Shop | Structure/function claims ONLY — no disease references |
+| About Dr. Stu | Credentials, NYC Marathon, mission — NO disease claims |
+| Science/Research | Published studies, citations, disclaimers — SEPARATE from products, NO buy buttons |
+| Podcast | Dr. Stu's Cellular Health Minute |
+| FAQ | Common questions, "consult your doctor" |
+
+## Financial Projections
+- Year 1: $200K | Year 2: $950K | Year 3: $2.5M
+- CAC: $30–50 blended | Market: $542M NA (2023), 15.2% CAGR
+- Unit economics: COGS $7–9 at 5K units, retail $50–75, gross margin 82–86%

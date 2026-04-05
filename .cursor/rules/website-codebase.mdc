@@ -1,0 +1,48 @@
+---
+description: TENACEA marketing website — stack, paths, deploy, and code conventions
+alwaysApply: true
+---
+
+# Website Codebase (TENACEA)
+
+## Location
+- Application root: **`website/`** (Next.js app, package name `tenacea-website`).
+- Workspace root may be `Mycotherapeutics/`; rules apply to both company strategy and the `website/` implementation.
+
+## Stack
+- **Next.js 15** (App Router), **React 19**, **TypeScript**, **Tailwind CSS v4**
+- **Static export:** `output: "export"` in `next.config.ts`; **`images.unoptimized: true`** (required for static hosting)
+- **Hosting:** **Cloudflare Pages** — deploy the **`out/`** directory after `npm run build`
+- **No API routes in production** as deployed: static export cannot host Next.js Route Handlers; Stripe/checkout must be client-side or external backend
+
+## Key source files
+| Area | Path |
+|------|------|
+| Patent-base ingredient constants | `website/src/lib/sunSoupPatent.ts` |
+| Root metadata (canonical, OG) | `website/src/app/layout.tsx` |
+| Client shell (nav, cart, footer) | `website/src/components/ClientLayout.tsx` |
+| Navbar, footer, cart, translate, speak | `website/src/components/` |
+| Pages | `website/src/app/**/page.tsx` |
+
+## Sun's Soup foundation in UI
+- Every SKU lists **Sun's Soup Herbal Foundation** (four botanicals from expired US #5437866) **before** product-specific actives.
+- **TENACEA Forte:** do **not** duplicate Shiitake in "Additional actives" — it already appears as *Shiitake (Lentinus edodes)* in the foundation block.
+
+## Public assets
+- Images: `website/public/images/`
+- Pre-generated neural voiceovers (science page): `website/public/audio/*.mp3` — regenerate via `website/generate-audio.py` (Python + edge-tts) if copy changes
+
+## Commands
+```bash
+cd website
+npm install
+npm run dev          # local dev
+npm run build        # produces website/out
+npx wrangler pages deploy out --project-name tenacea --branch main --commit-dirty=true
+```
+
+## DNS / custom domain
+- Script: `website/scripts/setup-tenacea-domain.ps1` — full DNS automation may require `CLOUDFLARE_API_TOKEN` with Zone DNS Edit; Wrangler OAuth alone often cannot edit DNS records.
+
+## Regulatory reminder
+- All **new** UI copy on the marketing site must follow **`.cursor/rules/regulatory-compliance.mdc`** (structure/function only on product paths; no disease claims on shop pages).

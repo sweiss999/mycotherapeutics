@@ -1,0 +1,40 @@
+---
+description: Scientific foundation — Peto's Paradox, multi-species cancer resistance framework, and key research
+alwaysApply: true
+---
+
+# Scientific Foundation
+
+## Core Thesis — Multi-Species Cancer Resistance (Peto's Paradox)
+Large, long-lived animals should have higher cancer rates (more cells, more divisions) — but they don't. Evolution solved cancer resistance multiple ways. TENACEA supports analogous pathways in humans using natural compounds.
+
+## Strategy 1 — Enhanced Apoptosis (Elephant-Inspired)
+- Elephants: 20 copies of TP53 vs humans' 1 copy; cells apoptose at 2x rate on DNA damage
+- LIF6 "zombie gene" — p53 detects damage → LIF6 → mitochondrial apoptosis
+- Humans lack functional LIF6. **Workaround:** Betulinic acid (Chaga) directly triggers mitochondrial apoptosis
+- **Compounds:** p53 activators (Curcumin, EGCG, Resveratrol, Baicalein); mitochondrial apoptosis (Betulinic acid/Chaga)
+
+## Strategy 2 — Growth Control (Naked Mole Rat-Inspired)
+- Live 30+ years, virtually zero cancer. Produce hyaluronan 5x larger (HMW-HA) than human HA
+- HMW-HA → CD44 receptor → p16INK4a → growth arrest ("early contact inhibition")
+- **Compounds:** Hyaluronidase inhibitors (EGCG, Quercetin, Baicalein); p16 support (Resveratrol, Curcumin, EGCG)
+
+## Strategy 3 — DNA Repair (Bowhead Whale-Inspired)
+- Live 200+ years, trillions of cells, cancer is rare. Enhanced ERCC1/ERCC3 repair genes, duplicated PCNA, enhanced FOXO3
+- **Compounds:** Nrf2/DNA repair (Sulforaphane); SIRT1/FOXO3 (Resveratrol, EGCG, Astragalus); antioxidant (Chaga)
+
+## Sun's Soup Patent Foundation
+- US Patent #5437866 — **EXPIRED, PUBLIC DOMAIN** (historical title in the patent record names malignancy; **do not** reuse that framing on consumer product pages — see **regulatory-compliance.mdc**).
+- Inventor: Alexander Sun, Ph.D. (formerly Yale)
+- **Four-ingredient base** (all required on every TENACEA SKU; website groups them as "Sun's Soup Herbal Foundation"): **Shiitake, Mung bean, Hedyotis diffusa, Scutellaria barbata** — details in **product-line.mdc** and `website/src/lib/sunSoupPatent.ts`.
+- Preclinical publication context: Shiitake alone = 60%; Mung bean alone = 53%; **combined = 82%** in the cited model — validates multi-ingredient synergy as a design principle (not a product claim).
+
+## Key Insight
+EGCG and Resveratrol provide the strongest coverage across ALL THREE strategies.
+
+## Top Clinical Studies
+1. PSK + Chemo, Gastric (751 pts): 73% vs 60% 5-year survival
+2. Meta-Analysis, 8 RCTs, Gastric (8,009 pts): HR 0.88, P=0.018
+3. PSK Colorectal (1,094 pts): 5-year OS OR 0.71 (P=0.006)
+4. Astragalus meta-analysis (34 RCTs): improved tumor response AND reduced chemo toxicity
+5. PSK is approved in Japan as adjunct cancer treatment since 1970s

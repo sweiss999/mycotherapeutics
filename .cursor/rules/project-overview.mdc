@@ -1,0 +1,41 @@
+---
+description: Legal entity vs brand, TENACEA overview, founder, identity, domains, handover pointer
+alwaysApply: true
+---
+
+# Mycotherapeutics / TENACEA — Project Overview
+
+## Legal entity vs brand
+- **Legal entity:** **Mycotherapeutics Inc.** — use for copyright, contracts, entity references, and footer text ("© … Mycotherapeutics Inc.").
+- **Consumer brand:** **TENACEA** — dietary supplement line, product names, and customer-facing brand voice.
+- **Brand architecture:** "Dr. Stu's Tenacea" — personal brand wrapping the product name where appropriate.
+
+## TENACEA (brand)
+- **Pronunciation:** teh-NAY-see-uh
+- **Etymology:** Latin *tenax* (tenacious) + pharmaceutical suffix *-cea*
+- **Mission:** Nutraceutical company building multi-mushroom immune support supplements informed by resilient species and rigorous science (structure/function positioning only on consumer channels).
+- **Trademark:** Attorney search pending before finalizing. Intent to Use for TENACEA (Class 5 dietary supplements, TEAS Plus) when cleared.
+
+## Founder — Dr. Stuart Weiss, MD, FACEP, FAAP
+- 41+ years clinical experience
+- Medical Director, NYC Marathon (world's largest marathon)
+- Based in New York; significant time in Tamarindo, Costa Rica
+- Family health history informs mission (keep **disease-specific detail out of product marketing** per regulatory rules)
+- Personal connection to gelsolin amyloidosis (rare hereditary disease — separate exploratory track)
+- **Camera-shy** — content strategy must work WITHOUT on-camera video of Dr. Weiss. Voice-first / podcast-first.
+
+## Business Advisor — Paul McGowan
+- CEO of PS Audio (high-end audio, Boulder, CO); business strategy and launch guidance
+
+## Visual Identity
+- **Colors:** Deep forest greens (primary), medical navy blue (secondary), warm gold accents
+- **Typography:** Clean sans-serif + subtle serif accents
+- **Imagery:** Macro mushroom photography, cellular imagery, warm human moments
+- **Packaging:** Amber glass bottles, sophisticated minimalist labels, shrink bands
+
+## Domains & properties
+- Primary site: **tenacea.com** (also www). Preview: `*.tenacea.pages.dev` on Cloudflare Pages.
+- Also register/secure when available: DrStusTenacea.com, TenaceaHealth.com; @Tenacea on major social platforms.
+
+## Repository handover
+- Project root **`HANDOVER.md`** summarizes stack, deploy, patent-base rules, and gaps for new developers or AI sessions—read it when onboarding.
